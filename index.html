@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Empire — Stop, Drop & Side Scroll</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="arcade-cabinet">
+    <header class="cabinet-top">
+      <span class="marquee">★ PRIME EMPIRE ★ TERRA DOMINA ★ STOP · DROP · SIDE SCROLL ★</span>
+    </header>
+
+    <div class="screen-bezel">
+      <canvas id="game" width="960" height="540" tabindex="0"></canvas>
+      <div id="overlay" class="overlay">
+        <h1 id="overlay-title">PRIME EMPIRE</h1>
+        <p id="overlay-sub">Stop, Drop &amp; Side Scroll</p>
+        <p id="overlay-body">3 levels! Terra Domina → Temple of Madness → Game Master's Throne.<br />Grab LOOT chests · hold ↑ in air to fly (Airjitzu)</p>
+        <p class="controls">
+          ← → Move &nbsp;·&nbsp; ↑ / Space Jump &nbsp;·&nbsp; ↓ Drop through<br />
+          <span class="hint">Double-jump over walls · Get the LOOT chest · Hold ↑ in air to fly (Airjitzu)</span>
+        </p>
+        <button id="start-btn" type="button">INSERT COIN</button>
+      </div>
+    </div>
+
+    <footer class="cabinet-bottom">
+      <div class="hud-bar">
+        <span id="hud-lives">♥♥♥♥</span>
+        <span id="hud-level">LV 1/3</span>
+        <span id="hud-zone">TERRA DOMINA</span>
+        <span id="hud-score">000000</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
